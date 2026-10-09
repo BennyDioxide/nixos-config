@@ -18,7 +18,6 @@
   ];
 
   home.sessionVariables = {
-    EDITOR = "hx";
     PATH = "~/.cargo/bin:~/.local/bin:$PATH";
   };
 
