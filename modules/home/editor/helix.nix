@@ -5,6 +5,17 @@
   programs.helix = {
     enable = true;
     package = pkgs.steelix;
+    extraPackages = with pkgs; [
+      clang-tools
+      lldb
+      ty
+      steel
+      fennel-ls
+      fnlfmt
+      nixd
+      clojure-lsp
+      cljfmt
+    ];
     settings = {
       theme = "fleet_dark";
       editor = {
