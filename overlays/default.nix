@@ -15,11 +15,4 @@ with prev;
       self.packages.${system}.rime-yuhao-ming
     ];
   };
-
-  #  helix = prev.helix.overrideAttrs (_: {
-  #    cargoBuildFeatures = [
-  #      "git"
-  #      "steel"
-  #    ];
-  #  });
 }

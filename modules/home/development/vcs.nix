@@ -1,9 +1,14 @@
-{ lib, pkgs, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 
 let
   name = "BennyDioxide";
   email = "bennystyang@proton.me";
-  editor = lib.getExe pkgs.helix;
+  editor = lib.getExe config.programs.helix.package;
   pager = lib.getExe pkgs.delta;
 in
 {

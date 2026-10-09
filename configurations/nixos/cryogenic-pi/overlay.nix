@@ -3,7 +3,7 @@ let
   overlay = final: prev: {
     inherit (unstablePkgs)
       nushell
-      helix
+      steelix
       zed-editor
       ghostty
       kitty

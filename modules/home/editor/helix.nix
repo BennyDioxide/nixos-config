@@ -4,6 +4,7 @@
   xdg.mimeApps.associations.added."inode/directory" = [ "Helix.desktop" ];
   programs.helix = {
     enable = true;
+    package = pkgs.steelix;
     settings = {
       theme = "fleet_dark";
       editor = {

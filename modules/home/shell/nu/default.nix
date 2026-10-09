@@ -1,4 +1,7 @@
-{ lib, pkgs, ... }:
+{
+  config,
+  ...
+}:
 {
   programs.nushell = {
     enable = true;
@@ -6,7 +9,7 @@
     envFile.source = ./env.nu;
     environmentVariables = {
       CARAPACE_BRIDGES = "zsh,bash";
-      EDITOR = "${lib.getExe pkgs.helix}";
+      inherit (config.home.sessionVariables) EDITOR;
     };
     shellAliases = {
       bottles-cli = "flatpak run --command=bottles-cli com.usebottles.bottles";

@@ -49,7 +49,7 @@ in
   };
   users.users.root.initialHashedPassword = ""; # FIXME
   environment.systemPackages = with pkgs; [
-    helix
+    steelix
     btop
     yazi
     bat
