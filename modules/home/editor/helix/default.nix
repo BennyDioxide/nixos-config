@@ -1,14 +1,130 @@
-{ lib, pkgs, ... }:
-
 {
+  flake,
+  lib,
+  pkgs,
+  ...
+}:
+let
+  inherit (flake.inputs) nhx helix-fcitx-focus;
+  inherit (pkgs.stdenv.hostPlatform) system;
+  nhxPkgs = nhx.legacyPackages.${system};
+in
+{
+  imports = [
+    flake.inputs.nhx.homeManagerModules.default
+  ];
+
   xdg.mimeApps.associations.added."inode/directory" = [ "Helix.desktop" ];
   xdg.configFile."helix/helix.scm".source = ./helix.scm;
-  xdg.configFile."helix/init.scm".source = ./init.scm;
+
+  programs.nhx = {
+    enable = true;
+    package = null;
+    steel = {
+      enable = true;
+      lsp.enable = true;
+      extra = builtins.readFile ./init.scm;
+    };
+
+    plugins = {
+      forest.enable = true;
+
+      oil.enable = true;
+
+      previously = {
+        enable = true;
+        requirePath = "previously.hx/previously.scm";
+      };
+
+      show-keys = {
+        enable = true;
+        requirePath = "showkeys/showkeys.scm";
+      };
+
+      fake-warp = {
+        enable = true;
+        extra = "(install-fake-warp!)";
+      };
+
+      moka = {
+        enable = true;
+        config = {
+          sections = [
+            {
+              align = "left";
+              segments = [
+                { kind = "mode"; }
+                { kind = "file"; }
+              ];
+            }
+            {
+              align = "right";
+              segments = [
+                { kind = "lsp"; }
+                { kind = "git-branch"; }
+                { kind = "position"; }
+              ];
+            }
+          ];
+          bufferline.enable = false;
+        };
+      };
+
+      trail.enable = true;
+
+      scooter.enable = true;
+
+      steel-pty = {
+        enable = true;
+        requirePath = "steel-pty/term.scm";
+        extra = ''(set-default-shell! "nu")'';
+      };
+
+      paredit = {
+        enable = true;
+        requirePath = "paredit.hx/paredit.scm";
+      };
+
+      splash-hx = {
+        enable = true;
+        requirePath = "splash-hx/splash.scm";
+      };
+    }
+    // lib.optionalAttrs pkgs.stdenv.hostPlatform.isLinux {
+      helix-fcitx-focus =
+        let
+          fcitx-focus = helix-fcitx-focus.packages.${system}.default;
+        in
+        {
+          enable = true;
+          package = fcitx-focus // {
+            cogName = "helix-fcitx-focus";
+            native = "${fcitx-focus}/lib";
+          };
+          requirePath = "helix-fcitx-focus/share/steel/cogs/helix-fcitx-focus/cogs/fcitx-focus.scm";
+        };
+
+      helix-discord-rpc = {
+        enable = true;
+        package = nhxPkgs.helixPlugins.buildHelixPluginWithNative {
+          pname = "helix-discord-rpc";
+          version = "0.1.0";
+          src = pkgs.fetchFromGitHub {
+            owner = "norinorin";
+            repo = "helix-discord-rpc";
+            rev = "5b5f134c30c3a3d9a6f3565e8cc56973230bc7ef";
+            hash = "sha256-L+fExKl4X1BHi+BIKHgBPtqyHHjqAc0qwyvCq8c0B0E=";
+          };
+          cargoHash = "sha256-YnAQ1NFP3hEV/nNK/L8TGpOgqXTU/40WpFbFd5kHizA=";
+        };
+      };
+    };
+  };
 
   programs.helix = {
     enable = true;
-    defaultEditor = true;
     package = pkgs.steelix;
+    defaultEditor = true;
     extraPackages = with pkgs; [
       clang-tools
       lldb

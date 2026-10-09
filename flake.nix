@@ -56,6 +56,14 @@
     waydroid-nvidia-nix.url = "github:yigexuanmu/waydroid-nvidia-nix";
     waydroid-nvidia-nix.inputs.nixpkgs.follows = "nixpkgs";
     magix.url = "github:dschrempf/magix";
+    nhx = {
+      url = "github:Ra77a3l3-jar/nhx";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    helix-fcitx-focus = {
+      url = "github:mtul0729/helix-fcitx-focus";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
