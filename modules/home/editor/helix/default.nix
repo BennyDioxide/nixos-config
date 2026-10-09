@@ -2,6 +2,9 @@
 
 {
   xdg.mimeApps.associations.added."inode/directory" = [ "Helix.desktop" ];
+  xdg.configFile."helix/helix.scm".source = ./helix.scm;
+  xdg.configFile."helix/init.scm".source = ./init.scm;
+
   programs.helix = {
     enable = true;
     package = pkgs.steelix;

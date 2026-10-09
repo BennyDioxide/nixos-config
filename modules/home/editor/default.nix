@@ -11,7 +11,7 @@ in
 {
   imports = [
     # ./emacs.nix
-    ./helix.nix
+    ./helix
     ../programs/rime-ls.nix
   ];
 
