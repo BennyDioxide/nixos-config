@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-  services.activitywatch.enable = true;
+  services.activitywatch.enable = false;
   services.activitywatch.watchers = {
     awatcher.package = pkgs.awatcher;
   };

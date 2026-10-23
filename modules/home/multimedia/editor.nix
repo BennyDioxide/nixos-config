@@ -1,4 +1,4 @@
 { pkgs, ... }:
 {
-  home.packages = [ pkgs.davinci-resolve ];
+  # home.packages = [ pkgs.davinci-resolve ];
 }
