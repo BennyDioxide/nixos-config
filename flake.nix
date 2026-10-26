@@ -46,7 +46,7 @@
     # hyprland.url = "github:hyprwm/Hyprland";
     # hyprland.url = "git+https://github.com/hyprwm/Hyprland?submodules=1";
     # niri.url = "github:sodiboo/niri-flake";
-    noctalia.url = "github:noctalia-dev/noctalia/v5.0.1";
+    noctalia.url = "github:noctalia-dev/noctalia/v5.3.0";
     pano-scrobbler-flake.url = "github:kawaiiDango/pano-scrobbler-flake";
     steam-presence = {
       url = "github:JustTemmie/steam-presence";
