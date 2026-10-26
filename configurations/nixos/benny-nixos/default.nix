@@ -35,6 +35,7 @@ in
     musnix.nixosModules.musnix
     self.nixosModules.steam
     ./hardware-configuration.nix
+    ./desktop.nix
     ./immich.nix
     ./waydroid.nix
     ../../../modules/nixos/secret.nix
@@ -260,35 +261,6 @@ in
     NIXOS_OZONE_WL = "1";
   };
 
-  services.xserver = {
-    enable = true;
-    excludePackages = with pkgs; [ xterm ];
-  };
-
-  services.displayManager = {
-    defaultSession = "hyprland-uwsm";
-    autoLogin = {
-      enable = true;
-      user = username;
-    };
-  };
-
-  services.displayManager.sddm = {
-    enable = true;
-    wayland.enable = true;
-    autoNumlock = true;
-  };
-
-  # services.desktopManager.plasma6.enable = true;
-
-  environment.plasma6.excludePackages = with pkgs.kdePackages; [
-    oxygen
-    elisa
-  ];
-
-  programs.hyprland.enable = true;
-  programs.hyprland.withUWSM = true;
-
   # https://nixos.wiki/wiki/KDE#GTK_themes_are_not_applied_in_Wayland_applications_.2F_Window_Decorations_missing_.2F_Cursor_looks_different
   programs.dconf.enable = true;
 
@@ -300,11 +272,6 @@ in
       nvidia-vaapi-driver
       libvdpau-va-gl
     ];
-  };
-
-  services.xserver.windowManager.xmonad = {
-    # enable = true;
-    enableContribAndExtras = true;
   };
 
   # Load Nvidia driver for XOrg and Wayland
