@@ -3,7 +3,6 @@
   description = "Benny's NixOS configuration";
 
   nixConfig.extra-substituters = [
-    "https://cache.garnix.io"
     "https://nix-community.cachix.org"
     "https://cache.nixos-cuda.org"
     "https://nixos-raspberrypi.cachix.org"
