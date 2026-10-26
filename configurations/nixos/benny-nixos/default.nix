@@ -12,7 +12,6 @@
 let
   inherit (flake) self inputs;
   inherit (inputs)
-    impermanence
     musnix
     ;
   username = "benny";
@@ -31,10 +30,10 @@ in
     self.nixosModules.default
     self.nixosModules.common
     self.nixosModules.kmscon
-    impermanence.nixosModules.impermanence
     musnix.nixosModules.musnix
     self.nixosModules.steam
     ./hardware-configuration.nix
+    ./preservation.nix
     ./desktop.nix
     ./immich.nix
     ./waydroid.nix

@@ -150,24 +150,6 @@ in
     }
   ];
 
-  environment.persistence.${persistent} = {
-    hideMounts = true;
-
-    directories = [
-      "/etc/NetworkManager/system-connections"
-      "/etc/ssh"
-      "/root"
-      "/var"
-      "/srv"
-    ];
-
-    files = [
-      "/etc/machine-id"
-    ];
-
-    users.benny = { };
-  };
-
   systemd.services.nix-daemon = {
     environment.TMPDIR = "/var/cache/nix"; # Where Nix Daemon evaluates derivation
     serviceConfig.CacheDirectory = "nix"; # Automatically create /var/cache/nix when Nix Daemon starts

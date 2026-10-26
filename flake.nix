@@ -36,7 +36,6 @@
     disko.url = "github:nix-community/disko";
     disko.inputs.nixpkgs.follows = "nixpkgs";
     preservation.url = "github:nix-community/preservation";
-    impermanence.url = "github:nix-community/impermanence";
     ragenix.url = "github:yaxitech/ragenix";
     ragenix.inputs.nixpkgs.follows = "nixpkgs"; # deprecated "or"
     secrets.url = "git+ssh://git@github.com/BennyDioxide/nix-secrets.git?shallow=1";
