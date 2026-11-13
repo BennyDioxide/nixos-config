@@ -2,12 +2,12 @@
   flake,
   lib,
   pkgs,
+  helixPlugins,
   ...
 }:
 let
-  inherit (flake.inputs) nhx helix-fcitx-focus;
+  inherit (flake.inputs) helix-fcitx-focus;
   inherit (pkgs.stdenv.hostPlatform) system;
-  nhxPkgs = nhx.legacyPackages.${system};
 in
 {
   imports = [
@@ -73,6 +73,10 @@ in
       trail.enable = true;
 
       scooter.enable = true;
+      scooter.package = helixPlugins.scooter.overrideAttrs {
+        nativeBuildInputs = [ pkgs.pkgconf ];
+        buildInputs = [ pkgs.oniguruma ];
+      };
 
       steel-pty = {
         enable = true;
@@ -106,7 +110,7 @@ in
 
       helix-discord-rpc = {
         enable = true;
-        package = nhxPkgs.helixPlugins.buildHelixPluginWithNative {
+        package = helixPlugins.buildHelixPluginWithNative {
           pname = "helix-discord-rpc";
           version = "0.1.0";
           src = pkgs.fetchFromGitHub {

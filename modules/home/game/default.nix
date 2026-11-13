@@ -7,7 +7,6 @@ let
       pkgs.graalvmPackages.graalvm-ce
       pkgs.temurin-bin-25
       pkgs.zulu25
-      pkgs.zulu8
     ];
   };
 in

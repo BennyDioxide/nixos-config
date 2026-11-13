@@ -5,6 +5,7 @@
   pkg-config,
   dbus,
   openssl,
+  zstd,
   xz,
   bzip2,
   systemdLibs,
@@ -15,7 +16,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   version = "0.1.2";
 
   src = fetchFromGitHub {
-    owner = "mistrmochov";
+    owner = "BennyDioxide";
     repo = "WaydroidSU";
     rev = finalAttrs.version;
     hash = "sha256-ICC/lTUSUpeg/RZOfLJzplt3aQBXlNg1ng8yANGVMgA=";
@@ -28,6 +29,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   buildInputs = [
     dbus
     openssl
+    zstd
     xz
     bzip2
     systemdLibs

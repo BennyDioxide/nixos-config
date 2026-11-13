@@ -20,11 +20,9 @@
         ffmpeg_7
         fontconfig
         freetype
-        fuse2
         fuse3
         gdk-pixbuf
         glib
-        gtk2
         gtk3
         harfbuzz
         icu

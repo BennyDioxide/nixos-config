@@ -17,7 +17,6 @@ in
 
   config = {
     home.packages = with pkgs; [
-      hyprland-qtutils
       hyprland-qt-support
       hyprcursor
       hyprpicker

@@ -61,7 +61,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     helix-fcitx-focus = {
-      url = "github:mtul0729/helix-fcitx-focus";
+      url = "github:mtul0729/helix-fcitx-focus/d2572a926b9c71ee1f61666cff27a76096d1b323";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
