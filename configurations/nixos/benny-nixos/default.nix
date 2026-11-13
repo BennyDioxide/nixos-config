@@ -12,6 +12,7 @@
 let
   inherit (flake) self inputs;
   inherit (inputs)
+    bootvine
     musnix
     ;
   username = "benny";
@@ -30,6 +31,7 @@ in
     self.nixosModules.default
     self.nixosModules.common
     self.nixosModules.kmscon
+    bootvine.nixosModules.default
     musnix.nixosModules.musnix
     self.nixosModules.steam
     ./hardware-configuration.nix
@@ -70,13 +72,15 @@ in
             path: boot():/EFI/Microsoft/Boot/bootmgfw.efi
       '';
     };
-    plymouth.enable = true;
+    # plymouth.enable = true;
     binfmt.emulatedSystems = [ "aarch64-linux" ];
     supportedFilesystems = [
       "ntfs"
       "bcachefs"
     ];
   };
+
+  services.bootvine.enable = true;
 
   nix.settings.extra-platforms = config.boot.binfmt.emulatedSystems;
 
