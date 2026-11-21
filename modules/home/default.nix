@@ -18,7 +18,7 @@
   ];
 
   home.sessionVariables = {
-    PATH = "~/.cargo/bin:~/.local/bin:$PATH";
+    PATH = "~/.cargo/bin:~/.local/bin:~/.dotnet/tools:$PATH";
   };
 
   home.packages = with pkgs; [
