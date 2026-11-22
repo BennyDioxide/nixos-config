@@ -30,5 +30,5 @@
     flake-registry = ./flake-registry.json;
   };
 
-  nix.package = pkgs.lix;
+  nix.package = pkgs.nix;
 }
