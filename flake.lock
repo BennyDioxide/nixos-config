@@ -51,17 +51,15 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1795177966,
-        "narHash": "sha256-sRE3N7Wl1M3kQ2v9UX+skYbG3GK+fQ9JANn9MjJV5ZQ=",
-        "ref": "refs/heads/main",
-        "rev": "958cfa1b54451a7481f315de76bcf5a4400e2793",
-        "revCount": 150,
-        "type": "git",
-        "url": "https://codeberg.org/wvhulle/bootvine"
+        "lastModified": 1795417174,
+        "narHash": "sha256-YZhRJqsSuwA/Xh5RSELzVh1j7q9d+gwCc4iQs6cd4J0=",
+        "rev": "6c47a9d0f4892ba3a785d0ec21e834992b5094d2",
+        "type": "tarball",
+        "url": "https://codeberg.org/api/v1/repos/wvhulle/bootvine/archive/6c47a9d0f4892ba3a785d0ec21e834992b5094d2.tar.gz"
       },
       "original": {
-        "type": "git",
-        "url": "https://codeberg.org/wvhulle/bootvine"
+        "type": "tarball",
+        "url": "https://codeberg.org/wvhulle/bootvine/archive/v0.1.5.tar.gz"
       }
     },
     "chaotic": {
