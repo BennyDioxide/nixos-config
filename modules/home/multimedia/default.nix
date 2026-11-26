@@ -20,7 +20,7 @@ in
 
   home.packages =
     let
-      inherit (flake.self.packages.${system}) picard spun;
+      inherit (flake.self.packages.${system}) spun;
     in
     with pkgs;
     [

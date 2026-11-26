@@ -34,8 +34,6 @@ pythonPackages.buildPythonApplication (finalAttrs: {
   pname = "picard";
   version = "3.0.0rc1";
   pyproject = true;
-  strictDeps = true;
-  __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "metabrainz";

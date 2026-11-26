@@ -176,7 +176,7 @@ in
     via
     just
     nh
-    nvtopPackages.nvidia
+    nvtop
     duperemove
     perf
     ddcutil
