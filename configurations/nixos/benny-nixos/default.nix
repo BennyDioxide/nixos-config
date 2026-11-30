@@ -60,6 +60,7 @@ in
         efiSysMountPoint = "/boot";
       };
       limine.enable = true;
+      limine.enableNg = true;
       limine.extraEntries = ''
         /CachyOS
             protocol: linux
