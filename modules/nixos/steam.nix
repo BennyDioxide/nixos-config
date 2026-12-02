@@ -10,7 +10,17 @@
   ];
   programs.steam = {
     enable = true;
+    package = pkgs.steam.override {
+      extraEnv = {
+        GI_TYPELIB_PATH = "/usr/lib/girepository-1.0:/usr/lib64/girepository-1.0";
+      };
+    };
     extraPackages = with pkgs; [
+      # steam-runtime-launch-options
+      gobject-introspection
+      gtk3
+      (python3.withPackages (p: [ p.pygobject3 ]))
+
       libgdiplus
       sqlite
     ];
