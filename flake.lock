@@ -747,6 +747,19 @@
         "type": "github"
       }
     },
+    "nixpkgs_9": {
+      "locked": {
+        "lastModified": 1794537146,
+        "narHash": "sha256-bTKSclXJAmo9qdxPedTBHUGr8awPr4BrbOoOutJsYIc=",
+        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1119549.d5cc68339997/nixexprs.tar.zst?lastModified=1794537146&rev=d5cc6833999746cffdfe0598f7bc801a57b887a9"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+      }
+    },
     "noctalia": {
       "inputs": {
         "nixpkgs": "nixpkgs_7"
@@ -843,6 +856,7 @@
         "pano-scrobbler-flake": "pano-scrobbler-flake",
         "preservation": "preservation",
         "ragenix": "ragenix",
+        "sable": "sable",
         "secrets": "secrets",
         "steam-presence": "steam-presence",
         "waydroid-nvidia-nix": "waydroid-nvidia-nix"
@@ -905,6 +919,24 @@
       "original": {
         "owner": "oxalica",
         "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "sable": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_9"
+      },
+      "locked": {
+        "lastModified": 1796425645,
+        "narHash": "sha256-vl6amWbZMnAoiqjZmG999GJQvUSLcsJ0NGbLzIuTG/s=",
+        "owner": "SableClient",
+        "repo": "sable-next",
+        "rev": "ddc04aff893a0fd2887298991a58deb01852eee9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "SableClient",
+        "repo": "sable-next",
         "type": "github"
       }
     },

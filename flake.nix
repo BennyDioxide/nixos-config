@@ -56,6 +56,7 @@
     waydroid-nvidia-nix.url = "github:yigexuanmu/waydroid-nvidia-nix";
     waydroid-nvidia-nix.inputs.nixpkgs.follows = "nixpkgs";
     magix.url = "github:dschrempf/magix";
+    sable.url = "github:SableClient/sable-next";
     nhx = {
       url = "github:Ra77a3l3-jar/nhx";
       inputs.nixpkgs.follows = "nixpkgs";

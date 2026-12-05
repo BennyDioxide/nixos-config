@@ -1,10 +1,12 @@
 {
+  flake,
   lib,
   pkgs,
   ...
 }:
 let
-  inherit (pkgs.stdenv.hostPlatform) isDarwin;
+  inherit (pkgs.stdenv.hostPlatform) system isDarwin;
+  inherit (flake.inputs) sable;
 in
 {
   imports = [
@@ -31,5 +33,6 @@ in
       #   withVencord = true;
       # })
       vesktop
+      sable.packages.${system}.sable-desktop
     ];
 }
