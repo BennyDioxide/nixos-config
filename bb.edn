@@ -31,14 +31,14 @@
    switch-home (shell' "nh home switch . --ask")
    boot (nh-os "boot")
    update (do
-            (shell' "jj new -m \"chore(deps): Update main inputs\"")
+            (shell' "jj new -m \"inputs: Update main inputs\"")
             (run 'update-main-inputs)
             (run 'switch))
    update-all-inputs (shell' "nix flake update")
    update-main-inputs (let [main-inputs ["nixpkgs" "home-manager" "nix-darwin" "chaotic"]]
                         (shell' (str "nix flake update " (str/join " " main-inputs))))
    update-nix-index-db (do
-                         (shell' "jj new -m \"chore(deps): Update nix-index-database\"")
+                         (shell' "jj new -m \"inputs: Update nix-index-database\"")
                          (shell' "nix flake update nix-index-database")
                          (run 'switch))
    gc-store (shell' "nix store gc")
