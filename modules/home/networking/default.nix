@@ -33,6 +33,6 @@ in
       #   withVencord = true;
       # })
       vesktop
-      sable.packages.${system}.sable-desktop
+      # sable.packages.${system}.sable-desktop
     ];
 }

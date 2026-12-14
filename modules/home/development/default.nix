@@ -62,7 +62,7 @@ in
       pnpm # nodePackages removed
       # elan
       nil
-      babashka
+      # babashka
       marksman
 
       android-tools
