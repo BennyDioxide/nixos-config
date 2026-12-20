@@ -11,9 +11,11 @@
     # "https://anyrun.cachix.org"
     "https://niri.cachix.org"
     "https://noctalia.cachix.org"
+    "https://crychic.cachix.org"
   ];
 
   nixConfig.extra-trusted-public-keys = [
+    "crychic.cachix.org-1:4m+TnbPI+CZ0NxH4elwl8YWX/9HdtwnvxgDVUdrw0cI="
     "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
     "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
     "nixos-raspberrypi.cachix.org-1:4iMO9LXa8BqhU+Rpg6LQKiGa2lsNh/j2oiYLNOQ5sPI="
@@ -48,6 +50,7 @@
     # hyprland.url = "git+https://github.com/hyprwm/Hyprland?submodules=1";
     # niri.url = "github:sodiboo/niri-flake";
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
+    crychic.url = "github:crychic-dev/crychic";
     pano-scrobbler-flake.url = "github:kawaiiDango/pano-scrobbler-flake";
     steam-presence = {
       url = "github:JustTemmie/steam-presence";
@@ -56,7 +59,6 @@
     waydroid-nvidia-nix.url = "github:yigexuanmu/waydroid-nvidia-nix";
     waydroid-nvidia-nix.inputs.nixpkgs.follows = "nixpkgs";
     magix.url = "github:dschrempf/magix";
-    sable.url = "github:SableClient/sable-next";
     nhx = {
       url = "github:Ra77a3l3-jar/nhx";
       inputs.nixpkgs.follows = "nixpkgs";

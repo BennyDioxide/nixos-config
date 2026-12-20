@@ -1,12 +1,12 @@
 {
-  # flake,
+  flake,
   lib,
   pkgs,
   ...
 }:
 let
   inherit (pkgs.stdenv.hostPlatform) system isDarwin;
-  # inherit (flake.inputs) sable;
+  inherit (flake.inputs) crychic;
 in
 {
   imports = [
@@ -24,7 +24,7 @@ in
 
       telegram-desktop
       # revolt-desktop
-      # element-desktop
+      crychic.packages.${system}.default
       # slack
     ]
     ++ lib.optionals (!isDarwin) [
