@@ -177,6 +177,7 @@ in
     git
     # via
     just
+    dua
     nh
     nvtop
     duperemove
