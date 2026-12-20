@@ -11,4 +11,9 @@ in
 
   services.emacs.enable = isLinux;
   programs.emacs.enable = isLinux;
+  programs.emacs.extraPackages = p: with pkgs; [
+    p.vterm
+    texinfo
+    emacs-lsp-booster
+  ];
 }
