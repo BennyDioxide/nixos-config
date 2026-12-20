@@ -2,7 +2,7 @@
 {
   home.packages = with pkgs; [
     blender
-    blockbench
+    # blockbench
     inkscape
     # krita
   ];

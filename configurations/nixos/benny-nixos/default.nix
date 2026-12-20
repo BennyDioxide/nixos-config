@@ -174,7 +174,7 @@ in
     fd
     fzf
     git
-    via
+    # via
     just
     nh
     nvtop
@@ -322,7 +322,7 @@ in
   services.freshrss.passwordFile = config.age.secrets.freshrss.path;
 
   hardware.keyboard.qmk.enable = true;
-  services.udev.packages = [ pkgs.via ];
+  # services.udev.packages = [ pkgs.via ];
 
   services.flatpak.enable = true;
 

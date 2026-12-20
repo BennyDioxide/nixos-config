@@ -1,12 +1,12 @@
 {
-  flake,
+  # flake,
   lib,
   pkgs,
   ...
 }:
 let
   inherit (pkgs.stdenv.hostPlatform) system isDarwin;
-  inherit (flake.inputs) sable;
+  # inherit (flake.inputs) sable;
 in
 {
   imports = [
@@ -32,7 +32,7 @@ in
       #   # withOpenASAR = true;
       #   withVencord = true;
       # })
-      vesktop
+      # vesktop
       # sable.packages.${system}.sable-desktop
     ];
 }
