@@ -42,21 +42,22 @@
         "crane": "crane",
         "flake-parts": "flake-parts",
         "import-tree": "import-tree",
+        "kmscon-upstream": "kmscon-upstream",
         "nixpkgs": [
           "nixpkgs"
         ],
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797016715,
-        "narHash": "sha256-dD7OrIKohcZRRXOFkHpjH0sScUyzXPT+4DCqtXldBRE=",
-        "rev": "5afaece4646d9e83816a89f3856c7cea261a8447",
+        "lastModified": 1797415341,
+        "narHash": "sha256-Uozsvf5lkghSR+jz7nEOkGIZXuEQ+DbdkuFbWIyxMFc=",
+        "rev": "ed8a826bfda191fc149247faf7214d4779613db1",
         "type": "tarball",
-        "url": "https://codeberg.org/api/v1/repos/wvhulle/bootvine/archive/5afaece4646d9e83816a89f3856c7cea261a8447.tar.gz"
+        "url": "https://codeberg.org/api/v1/repos/wvhulle/bootvine/archive/ed8a826bfda191fc149247faf7214d4779613db1.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://codeberg.org/wvhulle/bootvine/archive/v0.4.0.tar.gz"
+        "url": "https://codeberg.org/wvhulle/bootvine/archive/v0.5.0.tar.gz"
       }
     },
     "chaotic": {
@@ -385,6 +386,22 @@
       "original": {
         "owner": "vic",
         "repo": "import-tree",
+        "type": "github"
+      }
+    },
+    "kmscon-upstream": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797022337,
+        "narHash": "sha256-y5XXc77IWSUbZVwwfreYki71xsVl6WduIGmaq9j2RvU=",
+        "owner": "kmscon",
+        "repo": "kmscon",
+        "rev": "8f6af4273d01b77ca3b5b955118cd75bf2ea36ce",
+        "type": "github"
+      },
+      "original": {
+        "owner": "kmscon",
+        "repo": "kmscon",
         "type": "github"
       }
     },

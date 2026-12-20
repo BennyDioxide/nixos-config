@@ -40,7 +40,7 @@
     ragenix.inputs.nixpkgs.follows = "nixpkgs"; # deprecated "or"
     secrets.url = "git+ssh://git@github.com/BennyDioxide/nix-secrets.git?shallow=1";
     secrets.flake = false;
-    bootvine.url = "https://codeberg.org/wvhulle/bootvine/archive/v0.4.0.tar.gz";
+    bootvine.url = "https://codeberg.org/wvhulle/bootvine/archive/v0.5.0.tar.gz";
     bootvine.inputs.nixpkgs.follows = "nixpkgs";
     musnix.url = "github:musnix/musnix";
     musnix.inputs.nixpkgs.follows = "nixpkgs";

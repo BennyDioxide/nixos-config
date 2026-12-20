@@ -82,6 +82,7 @@ in
   };
 
   services.bootvine.enable = true;
+  services.bootvine.kmscon.enable = false;
 
   nix.settings.extra-platforms = config.boot.binfmt.emulatedSystems;
 
