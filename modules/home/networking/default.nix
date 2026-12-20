@@ -6,7 +6,7 @@
 }:
 let
   inherit (pkgs.stdenv.hostPlatform) system isDarwin;
-  inherit (flake.inputs) crychic;
+  inherit (flake.inputs) crychic cressida;
 in
 {
   imports = [
@@ -25,6 +25,7 @@ in
       telegram-desktop
       # revolt-desktop
       crychic.packages.${system}.default
+      cressida.packages.${system}.default
       # slack
     ]
     ++ lib.optionals (!isDarwin) [
@@ -32,7 +33,5 @@ in
       #   # withOpenASAR = true;
       #   withVencord = true;
       # })
-      # vesktop
-      # sable.packages.${system}.sable-desktop
     ];
 }

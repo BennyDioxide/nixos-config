@@ -51,6 +51,7 @@
     # niri.url = "github:sodiboo/niri-flake";
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
     crychic.url = "github:crychic-dev/crychic";
+    cressida.url = "github:Ly-sec/Cressida/v0.6.1";
     pano-scrobbler-flake.url = "github:kawaiiDango/pano-scrobbler-flake";
     steam-presence = {
       url = "github:JustTemmie/steam-presence";
